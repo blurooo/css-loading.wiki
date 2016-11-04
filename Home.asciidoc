@@ -6,20 +6,24 @@
 6. hide()接受一个timeout参数
 7. 使用示例：
     
-    `H5_loading.show();`    //默认配置显示loding
+`H5_loading.show();`    //默认配置显示loding
 
-    `H5_loading.show({color:"#666",background:"rgba(0,0,0.5)",timeout:0.5});`    //配置参数显示，允许只配置需要修改的参数
+`H5_loading.show({color:"#666",background:"rgba(0,0,0.5)",timeout:0.5});`    //配置参数显示，允许只配置需要修改的参数
 
-    `H5_loading.hide();`     //默认配置隐藏loading
+`H5_loading.hide();`     //默认配置隐藏loading
 
-    `H5_loading.hide(0.5);`  //隐藏loading的淡出动画时长修正为0.5s
+`H5_loading.hide(0.5);`  //隐藏loading的淡出动画时长修正为0.5s
 
 8. 配合ajax使用：
 
-    `$(document).ajaxSend(function(){
+    ```
+    $(document).ajaxSend(function(){
         H5_loading.show();
     });
+    ```
 
+    ```
     $(document).ajaxComplete(function(){
         H5_loading.hide();
-    });`
+    });
+    ```
