@@ -5,14 +5,16 @@
 5. show()接受一个option对象参数，option允许三个子参数：colorloading圆圈的颜色、background遮罩层的颜色、timeout淡入动画时长(s)。
 6. hide()接受一个timeout参数
 7. 使用示例：
-    
-`H5_loading.show();`    //默认配置显示loding
 
-`H5_loading.show({color:"#666",background:"rgba(0,0,0.5)",timeout:0.5});`    //配置参数显示，允许只配置需要修改的参数
+```
+    H5_loading.show();    //默认配置显示loding
 
-`H5_loading.hide();`     //默认配置隐藏loading
+    H5_loading.show({color:"#666",background:"rgba(0,0,0.5)",timeout:0.5});    //配置参数显示，允许只配置需要修改的参数
 
-`H5_loading.hide(0.5);`  //隐藏loading的淡出动画时长修正为0.5s
+    H5_loading.hide();     //默认配置隐藏loading
+
+    H5_loading.hide(0.5);  //隐藏loading的淡出动画时长修正为0.5s
+```
 
 8. 配合ajax使用：
 
